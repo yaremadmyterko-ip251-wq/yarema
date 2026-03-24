@@ -13,6 +13,23 @@
         <p>Демо-сайт для розміщення на GitHub Pages.</p>
       </header>
 
+      <section class="card controls" aria-label="Реєстрація користувача">
+        <h2>Реєстрація</h2>
+        <form id="registerForm" class="form-grid">
+          <label>
+            Логін
+            <input id="login" type="text" minlength="3" placeholder="Введіть логін" required />
+          </label>
+          <label>
+            Пароль
+            <input id="password" type="password" minlength="4" placeholder="Введіть пароль" required />
+          </label>
+          <button type="submit">Зареєструватись</button>
+        </form>
+        <p class="meta">Збережений логін: <span id="savedLogin">—</span></p>
+        <p class="hint">* Дані зберігаються локально в браузері (демо, не для реального банкінгу).</p>
+      </section>
+
       <section class="card balance-card" aria-label="Баланс">
         <p class="label">Поточний баланс</p>
         <p class="balance" id="balance">₴ 0.00</p>
