@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Мій банківський рахунок</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="hero">
+        <h1>Мій банківський рахунок</h1>
+        <p>Демо-сайт для розміщення на GitHub Pages.</p>
+      </header>
+
+      <section class="card controls" aria-label="Реєстрація користувача">
+        <h2>Реєстрація</h2>
+        <form id="registerForm" class="form-grid">
+          <label>
+            Логін
+            <input id="login" type="text" minlength="3" placeholder="Введіть логін" required />
+          </label>
+          <label>
+            Пароль
+            <input id="password" type="password" minlength="4" placeholder="Введіть пароль" required />
+          </label>
+          <button type="submit">Зареєструватись</button>
+        </form>
+        <p class="meta">Збережений логін: <span id="savedLogin">—</span></p>
+        <p class="hint">* Дані зберігаються локально в браузері (демо, не для реального банкінгу).</p>
+      </section>
+
+      <section class="card balance-card" aria-label="Баланс">
+        <p class="label">Поточний баланс</p>
+        <p class="balance" id="balance">₴ 0.00</p>
+        <p class="meta">Оновлено: <span id="updatedAt">—</span></p>
+      </section>
+
+      <section class="card controls" aria-label="Керування рахунком">
+        <h2>Операції</h2>
+        <form id="transactionForm" class="form-grid">
+          <label>
+            Сума (грн)
+            <input id="amount" type="number" min="1" step="0.01" placeholder="Наприклад 500" required />
+          </label>
+
+          <label>
+            Тип операції
+            <select id="type" required>
+              <option value="deposit">Поповнення</option>
+              <option value="withdraw">Зняття</option>
+            </select>
+          </label>
+
+          <button type="submit">Провести операцію</button>
+        </form>
+        <p class="hint">* Це навчальний демо-проєкт, не справжній банкінг.</p>
+      </section>
+
+      <section class="card" aria-label="Історія операцій">
+        <h2>Історія</h2>
+        <ul id="history" class="history-list"></ul>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
